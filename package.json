@@ -2,10 +2,10 @@
   "name": "calendly-clone",
   "version": "1.0.0",
   "private": true,
-  "description": "A production-ready Calendly clone — scheduling and booking app.",
+  "description": "A production-ready Calendly clone \u2014 scheduling and booking app.",
   "scripts": {
-    "dev": "pnpm --parallel --filter \"./apps/*\" dev",
-    "build": "pnpm --filter shared build && pnpm --filter api build && pnpm --filter web build",
+    "dev": "node init && pnpm --parallel --filter \"./apps/*\" dev",
+    "build": "node init && pnpm --filter shared build && pnpm --filter api build && pnpm --filter web build",
     "lint": "pnpm -r lint",
     "seed": "pnpm --filter api seed",
     "format": "prettier --write \"**/*.{ts,tsx,js,json,md}\""
